@@ -2,9 +2,12 @@
 
 The Round 1 files are written by `scripts/process_round1.py` (see the README). This document
 describes their content. The package of the submission was produced from UBFC-rPPG DATASET_2,
-subject 1. The recording of the dataset was first written as `target_video.mp4` (H.264 at
-constant rate factor 10, about 7.5 Mbit/s, original frame timing), and all other files were
-then computed from `target_video.mp4` itself, so that they match the delivered video:
+subject 1. The recording of the dataset was converted to H.264 with the original frame timing
+(constant rate factor 10, then 15 to meet the upload limit of the submission portal; the
+delivered `target_video.mp4` has about 2.0 Mbit/s), and all other files were then computed from
+`target_video.mp4` itself, so that they match the delivered video. At 640x480 this bitrate is
+0.22 bits per pixel, more than the 0.18 bits per pixel of the 5 Mbit/s that the competition
+specifies for a 1280x720 baseline recording:
 
 ```
 python scripts/process_round1.py target_video.mp4 --reference <subject1 ground_truth.txt> \
@@ -135,8 +138,7 @@ reference HR. An empty cell means that the value does not exist for that window.
 
 | Windows | MAE | RMSE | MAPE | Pearson r [95 % interval] | Bias | Limits of agreement | Within 5 bpm | Coverage |
 |---:|---:|---:|---:|---|---:|---|---:|---:|
-| 43 | 1.20 bpm | 1.41 bpm | 1.12 % | 0.83 [0.70, 0.90] | 0.08 bpm | [-2.71, 2.86] bpm | 100 % | 100 % |
+| 43 | 1.13 bpm | 1.34 bpm | 1.05 % | 0.84 [0.73, 0.91] | -0.02 bpm | [-2.67, 2.64] bpm | 100 % | 100 % |
 
-On the lossless recording of the dataset the same system gives an MAE of 1.19 bpm; the HR
-tracks from the two versions of the video differ by at most one step of the 0.5 bpm grid. The
-ONNX networks and the PyTorch checkpoints give the same HR track.
+On the lossless recording of the dataset the same system gives an MAE of 1.19 bpm. The ONNX
+networks and the PyTorch checkpoints give the same HR track.

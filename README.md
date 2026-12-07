@@ -55,7 +55,7 @@ MCD-rPPG only; UBFC-rPPG is never used for training (cross-dataset test).
 - End-to-end processing runs at a real-time factor of 0.93 to 0.96 on four CPU threads
   (Intel Xeon Platinum 8480+, no GPU, fixed-lag decoding with a lag of 5 s).
 - On the Round 1 target video (UBFC-rPPG subject 1, as delivered in H.264) the submitted system
-  reaches an MAE of 1.20 bpm, an RMSE of 1.41 bpm and a Pearson correlation of 0.83 over 43
+  reaches an MAE of 1.13 bpm, an RMSE of 1.34 bpm and a Pearson correlation of 0.84 over 43
   windows (MAE 1.19 bpm on the lossless source of the dataset).
 
 ## Method
