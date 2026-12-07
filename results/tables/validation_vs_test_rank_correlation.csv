@@ -1,0 +1,4 @@
+x,y,models,spearman,ci_lo,ci_hi
+mcdval networks alone,ubfc networks alone,10,0.7455,0.1749,0.9583
+mcdval networks alone,mcd networks alone,10,0.9758,0.8,1
+mcd networks alone,ubfc networks alone,10,0.7455,0.075,0.9847

@@ -1,0 +1,11 @@
+model,mcdval networks alone,ubfc networks alone,mcd networks alone
+ChromaPulse with 3 networks,6.5795,6.2592,5.5465
+ChromaPulse with 6 networks,6.4793,5.9146,5.4824
+Multi-region 3D-CDC,7.253,9.9722,6.1608
+PhysNet,6.8644,11.9348,5.8105
+PhysFormer,6.5768,9.1948,5.5346
+EfficientPhys,8.6775,7.2231,7.953
+RhythmFormer,5.7768,6.1689,4.8329
+RegionTCN,9.1864,8.7276,7.7902
+BeatFormer adaptation,14.2153,17.0714,12.2373
+HR-regression CNN,12.3809,21.5573,12.4965

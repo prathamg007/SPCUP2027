@@ -1,0 +1,14 @@
+# Acquisition metadata of the Round 1 target video (UBFC-rPPG DATASET_2, subject 1), stored in
+# the params structure of Round1_Baseline_None.mat. The dataset documents its recording setup
+# for all subjects together; quantities that it does not record per subject are left as NaN.
+
+dataset: UBFC-rPPG, DATASET_2
+subject_id: subject1
+camera: Logitech C920 HD Pro webcam
+source_video_format: uncompressed 8-bit RGB, 640 x 480, 30 frames per second (nominal)
+reference_device: CMS50E transmissive pulse oximeter (finger PPG and heart rate)
+illuminance_lux: .nan             # not measured; ambient indoor light (daylight and room lighting)
+illumination: ambient indoor light, illuminance not recorded by the dataset
+camera_distance_m: 1.0            # dataset-level value: the subject sits about 1 m from the camera
+subject_age_years: .nan           # not recorded by the dataset
+constraints_applied: None         # unmodified recording (baseline)

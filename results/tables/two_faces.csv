@@ -1,0 +1,11 @@
+system,layout,dataset,videos,MAE_vs_target,within5_of_target_pct,closer_to_bystander_pct,coverage_pct
+"ChromaPulse, designated target",side by side,UBFC,42,2.1531,87.39,1.6339,95.0566
+"ChromaPulse, designated target",small target next to a large bystander,UBFC,42,,0,0,0
+"ChromaPulse, designated target",side by side,MCD,179,2.8247,76.0512,3.2505,85.53
+"ChromaPulse, designated target",small target next to a large bystander,MCD,178,5.314,1.0665,0.3318,1.5879
+"Initial release, designated target",side by side,UBFC,42,2.0408,88.186,1.0892,95.0566
+"Initial release, designated target",small target next to a large bystander,UBFC,42,,0,0,0
+"Initial release, designated target",side by side,MCD,179,2.7692,75.9253,3.4078,85.53
+"Initial release, designated target",small target next to a large bystander,MCD,178,6.4715,1.1139,0.4147,1.5879
+"ChromaPulse, largest central face",side by side,UBFC,42,12.6804,56.1374,40.2597,100
+"ChromaPulse, largest central face",side by side,MCD,179,12.3791,44.4689,42.3089,100

@@ -1,0 +1,29 @@
+# Training recipe of one ChromaPulse network (separable FactorizePhys, 6,217 parameters).
+#
+#   chromapulse-train --config configs/train_network.yaml --set chunks=<chunk folder> \
+#       out=runs/seed0 seed=0
+#
+# The six networks of the submitted ensemble use this recipe with seed = 0 ... 5, trained from
+# random initialisation; the checkpoint of the last epoch is kept.
+
+chunks: cache/chunks/mcd          # training chunks written by chromapulse-chunks
+out: runs/chromapulse_seed0
+init: ""                          # random initialisation
+conv: separable                   # depthwise-separable 3-D convolutions
+epochs: 15
+batch_size: 8
+lr: 0.001                         # maximum of the one-cycle learning-rate schedule (AdamW)
+length: 100                       # chunk length in frames: 10 s at 10 Hz
+fs: 10.0
+curriculum: [[0, 1], [5, 2], [10, 3], [12, 4]]   # [first epoch, highest severity level admitted]
+level_weights: {4: 0.1}           # the hardest level receives one tenth of a share of each epoch
+val_max_level: 3
+w_pearson: 1.0                    # negative Pearson correlation
+w_freq: 0.5                       # spectral cross-entropy around the reference heart rate
+w_bandwidth: 0.1                  # power outside the heart-rate band
+hr_balance: true                  # balance the reference heart rate over 10 bpm bins
+label_qc: true                    # drop chunks whose reference PPG has an SNR below 2 dB
+raw_input: true                   # unnormalised 8-bit crops; augmentation on the training device
+seed: 0
+device: cuda
+num_workers: 2

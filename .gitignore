@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+
+# data, caches and run outputs are never committed
+/data/
+/cache/
+/runs/
+/testsets/
+/outputs/
+/Round1_Baseline/
+*.mp4
+*.avi
+*.mkv
+*.mat
+*.npy
+*.npz

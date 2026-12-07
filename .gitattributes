@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.onnx binary
+*.pt binary
+*.task binary
+*.tflite binary
+*.png binary

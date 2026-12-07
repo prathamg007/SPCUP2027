@@ -1,0 +1,14 @@
+# Versions with which the results of the report were produced (Python 3.12).
+numpy==2.2.6
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+pyyaml>=6.0
+mediapipe==1.2.2
+onnxruntime==1.32.0
+
+# Training, ONNX export and evaluation tools
+torch==2.5.1
+onnx>=1.15
+av==19.0.2
+pandas>=2.0
+matplotlib>=3.7

@@ -1,0 +1,37 @@
+# ChromaPulse: configuration of the system submitted to Round 1 of the IEEE Signal
+# Processing Cup 2027 (FaceVitals).
+#
+# Every option that is not listed here keeps its default value (src/chromapulse/config.py).
+# The network branch is the ensemble of six networks in weights/, passed with --weights:
+#
+#   python scripts/process_round1.py video.mp4 --reference ground_truth.txt
+#   chromapulse-run video.mp4 --config configs/submission.yaml \
+#       --weights weights/chromapulse_seed0.onnx,...,weights/chromapulse_seed5.onnx
+
+chrominance:
+  method: chrom                   # CHROM projection applied to each skin region
+  weighting: snr                  # regions pooled by SNR x unoccluded fraction x pixel-count factor
+  mask_mode: auto                 # detect a covered lower face and drop the lower-cheek regions
+  mask_weighting: pooled          # masked windows use one pooled trace over the upper-face regions
+  weight_smoothing: 0.5           # exponential smoothing of the region weights between windows
+  facing_weight: false            # no weighting by the orientation of a region towards the camera
+
+face:
+  skin_detector: colour           # per-subject skin chromaticity model
+  landmark_filter: ema            # exponential smoothing of the landmarks
+
+network:
+  crop_blur_sigma: 1.5            # Gaussian blur of the 72 x 72 crop (pixels) before the networks
+  crop_blur_unmasked_only: true   # no blur in chunks where the lower face is covered
+
+fusion:
+  network_bias_db: 8.0            # bias added to the SNR of the network branch (delta in the report)
+  sqi_temperature: 1.5            # temperature of the SNR softmax (tau in the report)
+  small_face_penalty_db: 0.0
+  mask_network_bonus_db: 0.0
+
+tracker:
+  mode: viterbi                   # maximum a posteriori heart-rate track over the recording
+  viterbi_snr_lo_db: -3.0         # windows at or below this fused SNR contribute the minimum evidence
+  viterbi_snr_hi_db: 6.0          # windows at or above this fused SNR contribute full evidence
+  viterbi_snr_min_scale: 0.1      # minimum evidence scale (gamma_min in the report)

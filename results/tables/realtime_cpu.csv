@@ -1,0 +1,10 @@
+configuration,subject,video_s,wall_s,real_time_factor,cpu_s_per_video_s
+ChromaPulse with 3 networks,subject1,52.863,48.07,0.9093,2.2371
+ChromaPulse with 3 networks,subject3,60.951,54.674,0.897,2.1712
+ChromaPulse with 3 networks,subject5,52.256,48.522,0.9285,2.2564
+ChromaPulse with 6 networks,subject1,52.863,49.554,0.9374,2.3401
+ChromaPulse with 6 networks,subject3,60.951,56.762,0.9313,2.2812
+ChromaPulse with 6 networks,subject5,52.256,49.928,0.9555,2.3657
+Initial release (reference),subject1,52.863,48.091,0.9097,2.2428
+Initial release (reference),subject3,60.951,54.849,0.8999,2.1701
+Initial release (reference),subject5,52.256,48.585,0.9297,2.2643

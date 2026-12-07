@@ -1,0 +1,20 @@
+model,group,params,gflops_per_forward,gflops_per_s_video,gpu_ms_per_forward,cpu4_ms_per_forward,cpu4_rtf
+PhysNet,"published (toolbox, 30 fps, non-overlapping chunks)",768577,35.1213,8.2316,3.0288,181.7197,0.0426
+PhysFormer,"published (toolbox, 30 fps, non-overlapping chunks)",7380865,102.4532,19.21,17.4293,943.6813,0.1769
+EfficientPhys,"published (toolbox, 30 fps, non-overlapping chunks)",2163081,41.2867,6.8811,4.4626,433.5241,0.0723
+TS-CAN,"published (toolbox, 30 fps, non-overlapping chunks)",2228643,81.7368,13.6228,7.3912,731.8893,0.122
+DeepPhys,"published (toolbox, 30 fps, non-overlapping chunks)",2228643,81.7368,13.6228,6.3759,699.4808,0.1166
+RhythmFormer,"published (toolbox, 30 fps, non-overlapping chunks)",3326017,77.709,14.5704,10.2891,1057.6115,0.1983
+FactorizePhys,"published (toolbox, 30 fps, non-overlapping chunks)",52168,5.9992,1.1248,5.0366,,
+iBVPNet,"published (toolbox, 30 fps, non-overlapping chunks)",1426865,86.3527,16.1911,8.0986,452.85,0.0849
+PhysMamba,"published (toolbox, 30 fps, non-overlapping chunks)",728769,99.2415,23.2597,19.6701,,
+Initial-release network,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",6217,0.4621,0.0924,1.8327,40.3914,0.0081
+ChromaPulse network,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",6217,0.4621,0.0924,1.8284,40.8149,0.0082
+Multi-region 3D-CDC,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",70154,2.8022,0.5604,2.5111,27.0024,0.0054
+PhysNet,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",768577,27.4385,5.4877,1.9588,137.7206,0.0275
+PhysFormer,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",7380865,81.6606,16.3321,15.0171,708.5272,0.1417
+EfficientPhys,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",2163081,22.937,4.5874,2.1598,224.7493,0.0449
+RhythmFormer,"Image networks as network branch (10 Hz, 100-frame chunks, hop 50)",3326017,18.4272,3.6854,10.0368,233.8163,0.0468
+RegionTCN,"colour traces (32 patches x 6 feats, 29.9 Hz, 256-frame windows, hop 128)",114290,0.2192,0.0512,1.4331,3.917,0.0009
+BeatFormer adaptation,"colour traces (32 patches x 6 feats, 29.9 Hz, 256-frame windows, hop 128)",12221,0.3316,0.0775,21.3881,263.1621,0.0615
+HR-regression CNN,"colour traces (32 patches x 6 feats, 29.9 Hz, 256-frame windows, hop 128)",142401,0.0682,0.0159,0.5286,0.9699,0.0002

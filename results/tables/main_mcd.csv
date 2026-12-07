@@ -1,0 +1,41 @@
+group,model,Baseline (original),C1 low light,C4 320x240,C5 10 fps 500 kbps,C6 aging,C7 mask,C1+C5,C5+C7,All together,Unfamiliar codecs (6-codec mix),C5 with H.265 (not in mean),C3 two faces,mean of 10,coverage %
+Final model,ChromaPulse,1.4298,2.9034,1.3869,2.4396,1.6501,1.9236,12.6873,3.2576,13.8061,3.593,3.2015,2.8247,4.5077,100
+ChromaPulse configurations,ChromaPulse with 6 networks (chosen),1.4298,2.9034,1.3869,2.4396,1.6501,1.9236,12.6873,3.2576,13.8061,3.593,3.2015,,4.5077,100
+ChromaPulse configurations,ChromaPulse with 3 networks,1.6049,2.8299,1.3755,2.8816,1.7399,2.0974,11.4461,3.5787,13.6112,3.604,3.6261,,4.4769,100
+ChromaPulse configurations,Initial release (reference),1.4558,3.0391,1.4038,2.3976,1.7022,2.0377,13.8392,3.3341,13.2697,3.6856,3.2625,2.7692,4.6165,100
+Other models of the team,"RegionTCN (3 seeds), Viterbi decoded",1.7387,11.9097,1.5576,4.3505,1.7819,2.8572,13.4721,5.4843,14.3513,5.3634,5.9908,,6.2867,99.3152
+Other models of the team,"RegionTCN (3 seeds), window peak",1.9748,15.7789,1.9802,5.6113,2.702,3.8337,15.2064,7.3603,16.4832,8.1007,6.9709,,7.9032,99.2273
+Other models of the team,"BeatFormer adaptation (3 seeds), Viterbi decoded",9.419,33.1246,9.3667,23.3001,14.7199,19.9428,35.698,29.9807,35.7524,25.4827,28.5508,,23.6787,99.3152
+Other models of the team,"BeatFormer adaptation (3 seeds), window peak",6.3303,17.0009,5.587,11.1758,7.511,10.0105,17.8236,13.8787,18.7558,12.3911,14.2998,,12.0465,99.2273
+Other models of the team,Multi-region 3D-CDC (3 seeds),1.6236,7.982,1.6978,3.8658,2.047,2.7834,15.303,5.1157,15.8775,5.6948,5.3117,,6.1991,99.9465
+Other models of the team,Multi-region 3D-CDC (3 seeds) in ChromaPulse pipeline,1.8119,5.4681,1.8157,3.5996,2.3763,3.0263,19.1387,4.3182,19.9826,4.1985,5.517,,6.5736,100
+Other models of the team,HR-regression CNN (3 seeds),12.0531,15.1207,12.7673,11.4279,11.751,12.2572,11.6048,11.6683,14.9087,11.4594,11.406,,12.5018,99.2273
+Other models of the team,ICA pipeline,9.5348,21.009,8.7746,15.4003,11.6405,15.1286,19.0243,17.1832,20.9457,21.7646,17.1532,,16.0406,99.2273
+Other models of the team,Hybrid region pipeline,16.7827,23.2106,14.192,15.8807,12.9564,14.8962,16.4099,16.9852,18.3124,23.6769,21.2271,,17.3303,99.8768
+Published architectures retrained from scratch on the training data of this study,"PhysNet (3 seeds, alone)",1.7097,6.8541,1.6858,3.6818,2.0405,3.0326,14.2474,5.8831,13.3968,6.1824,5.5729,,5.8714,99.9465
+Published architectures retrained from scratch on the training data of this study,PhysNet (3 seeds) in ChromaPulse pipeline,1.9689,5.6153,1.8613,3.3249,2.0345,2.8823,13.7099,5.2604,12.7723,5.3954,4.5326,,5.4825,100
+Published architectures retrained from scratch on the training data of this study,"PhysFormer (3 seeds, alone)",1.2575,7.4651,1.2147,2.6773,1.5226,1.63,15.6577,4.2,15.0868,4.8518,4.6344,,5.5564,99.9465
+Published architectures retrained from scratch on the training data of this study,PhysFormer (3 seeds) in ChromaPulse pipeline,1.5086,4.5077,1.5007,2.5765,1.8058,1.6776,15.4047,3.5761,14.2814,4.0777,3.5819,,5.0917,100
+Published architectures retrained from scratch on the training data of this study,"EfficientPhys (3 seeds, alone)",1.446,7.3491,1.5441,4.311,1.9349,3.7197,21.0188,8.9534,22.6317,7.0762,6.6212,,7.9985,99.9465
+Published architectures retrained from scratch on the training data of this study,EfficientPhys (3 seeds) in ChromaPulse pipeline,1.7881,13.0139,2.1974,5.4709,2.4409,4.8894,37.0209,16.3828,37.6655,10.3082,11.2208,,13.1178,100
+Published architectures retrained from scratch on the training data of this study,"RhythmFormer (3 seeds, alone)",1.0823,3.7162,1.1527,2.1194,1.2714,1.415,13.9801,2.9906,17.3941,3.4403,3.2074,,4.8562,99.9465
+Published architectures retrained from scratch on the training data of this study,RhythmFormer (3 seeds) in ChromaPulse pipeline,1.3906,3.3298,1.3515,2.0111,1.4705,1.6389,12.3057,2.4206,15.3197,3.0216,2.8174,,4.426,100
+Published architectures retrained from scratch on the training data of this study,"RhythmFormer (seeds 1, 2 only; seed 0 learned late), alone",1.1105,3.9474,1.1824,2.0902,1.2636,1.4527,14.2455,3.0424,17.9883,3.4908,3.2942,,4.9814,99.9465
+Published architectures retrained from scratch on the training data of this study,"RhythmFormer (seeds 1, 2 only; seed 0 learned late) in ChromaPulse pipeline",1.3898,3.173,1.3722,1.9575,1.4528,1.5242,12.2314,2.4053,15.8638,2.9913,2.8513,,4.4361,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",PhysNet,14.9474,20.445,14.9389,26.6005,12.5334,18.5003,26.4189,31.468,25.0735,26.3896,26.6023,,21.7315,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",PhysFormer,34.6294,36.1976,32.8763,27.7442,18.9094,27.6543,24.8263,33.8753,28.2003,38.2639,28.897,,30.3177,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",EfficientPhys,14.0764,17.03,14.1606,10.3606,4.8096,12.0454,27.138,17.2521,21.794,15.4609,13.9903,,15.4128,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",TS-CAN,26.0149,20.1911,26.8939,17.6756,13.4693,18.2282,29.852,19.9611,21.102,22.3195,19.7801,,21.5708,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",DeepPhys,16.9489,20.6491,17.8455,18.7161,15.0072,20.2983,32.2654,21.4801,22.5043,22.5819,18.6141,,20.8297,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",RhythmFormer,25.7095,34.035,24.3394,34.1097,24.7052,28.826,32.4734,39.2304,41.1711,34.1168,34.0094,,31.8717,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",FactorizePhys,4.0511,15.1628,4.0234,16.695,4.088,8.6263,18.4778,24.0199,20.4236,18.694,20.7871,,13.4262,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",iBVPNet,7.7892,15.6724,8.2605,16.6686,8.1291,12.151,19.2438,22.0622,20.4686,17.816,18.7524,,14.8261,100
+"Published checkpoints as released (PURE weights, toolbox protocol)",PhysMamba,26.6916,28.2703,26.7581,26.8626,9.3215,20.9014,23.5595,35.1952,26.9353,34.2106,30.3349,,25.8706,100
+Classical (no training),"CHROM, 8 regions (chrominance branch alone)",8.958,22.0822,9.0594,15.254,12.3612,14.0391,16.3366,18.0084,19.6527,21.6789,20.4707,,15.7431,99.9485
+Classical (no training),POS (toolbox),4.9521,17.6098,5.0283,21.3463,8.6689,15.0659,16.9564,30.6517,20.6996,22.939,28.8187,,16.3918,100
+Classical (no training),CHROM (toolbox),7.6817,16.9316,7.5781,19.2715,9.3525,13.5668,16.6873,21.3268,17.6566,17.175,29.917,,14.7228,100
+Classical (no training),ICA (toolbox),11.1459,17.2851,11.3886,19.392,10.9265,16.4684,17.413,24.5652,21.6991,18.6401,26.9135,,16.8924,100
+Classical (no training),GREEN (toolbox),13.9583,20.4678,13.8269,18.7689,14.4396,19.8512,25.0904,22.0462,32.8308,21.0958,19.4168,,20.2376,100
+Classical (no training),LGI (toolbox),8.7693,20.0261,8.9015,32.9021,12.6511,18.7466,19.3668,40.0628,26.806,31.5361,29.9939,,21.9769,100
+Classical (no training),PBV (toolbox),12.5596,21.1915,13.4925,25.6395,15.6772,21.4762,19.6319,34.0384,26.1213,27.9557,25.329,,21.7784,100
+Classical (no training),OMIT (toolbox),8.7438,20.0192,8.9226,32.9497,12.6786,18.7903,19.3604,40.0558,26.8134,31.4774,29.979,,21.9811,100

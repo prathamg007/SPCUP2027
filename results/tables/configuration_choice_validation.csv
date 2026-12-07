@@ -1,0 +1,7 @@
+configuration,output,Baseline (original),C1 low light,C4 320x240,C5 10 fps 500 kbps,C6 aging,C7 mask,C1+C5,C5+C7,All together,C5 with H.265,mean of 10
+ChromaPulse with 3 networks,full system,2.3039,4.9659,2.3002,4.5713,2.4687,2.9619,12.3668,5.1802,13.8003,6.7733,5.7693
+ChromaPulse with 3 networks,networks alone,2.0572,6.6023,1.9999,4.8834,2.2348,3.5903,14.9039,6.5257,15.7019,7.2951,6.5795
+ChromaPulse with 6 networks,full system,2.2968,4.9138,2.2926,4.1113,2.4263,2.7389,13.5464,5.0521,13.5114,6.0708,5.696
+ChromaPulse with 6 networks,networks alone,2.0555,6.6698,1.9927,4.6876,2.2203,3.4195,15.1806,6.0774,15.3605,7.1292,6.4793
+Initial release (reference),full system,2.3459,4.4947,2.3133,3.4838,2.443,2.8342,14.4898,4.8403,13.6645,5.763,5.6673
+Initial release (reference),networks alone,2.0806,6.563,1.9642,4.5457,2.1678,2.9787,15.9912,5.9808,15.2624,7.1523,6.4687
